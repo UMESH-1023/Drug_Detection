@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+requests
+rdkit
+faiss-cpu
+transformers
